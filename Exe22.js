@@ -66,4 +66,7 @@ for (var i = 1; i <= numRows; i++) {
   table.appendChild(row);
 }
 div.appendChild(table);
+<<<<<<< HEAD
 //End
+=======
+>>>>>>> de549b429664160333f1593f34a1409e4c68f732
